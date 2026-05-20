@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=Pathological
+Comment=A puzzle game involving marbles and wheels
+Exec=pathological-wrapper.sh
+Icon=net.gignac.Pathological
+Terminal=false
+Type=Application
+Categories=Game;LogicGame;
+Keywords=puzzle;marbles;pygame;
